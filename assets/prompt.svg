@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 40" width="440" height="40" role="img" aria-labelledby="title">
+  <title id="title">Slop coder. Just one more commit… git commit -m "ribbit"</title>
+  <style>
+    svg { color: #ffba83; }
+    text { font: bold 23px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: currentColor; }
+    .chevron { fill: #c1da64; }
+    .caret { fill: currentColor; }
+    .cursor { transform: translateX(var(--length)); }
+    .line:not(:first-of-type) { opacity: 0; }
+    @media (prefers-color-scheme: light) {
+      svg { color: #983e78; }
+      .chevron { fill: #557305; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: show 15s step-end infinite; }
+      .reveal { animation: type 15s steps(var(--chars), end) infinite; }
+      .cursor { animation: move 15s steps(var(--chars), end) infinite; }
+      .line, .reveal, .cursor { animation-delay: var(--start); }
+      .caret { animation: blink 1.05s step-end infinite; }
+      @keyframes show { 0% { opacity: 1 } 33.333%, 100% { opacity: 0 } }
+      @keyframes type { 0% { width: 0 } 10%, 29% { width: var(--length) } 33.333%, 100% { width: 0 } }
+      @keyframes move { 0% { transform: translateX(0) } 10%, 29% { transform: translateX(var(--length)) } 33.333%, 100% { transform: translateX(0) } }
+      @keyframes blink { 0% { opacity: 1 } 60% { opacity: 0 } }
+    }
+  </style>
+  <defs>
+    <path id="arrow" class="chevron" d="M-24 9h6v4h5v4h5v6h-5v4h-5v4h-6v-6h5v-3h4v-4h-4v-3h-5z"/>
+    <rect id="bar" class="caret" x="2" y="31" width="13" height="3"/>
+    <clipPath id="first"><rect class="reveal" width="140" height="40" style="--length:140px;--chars:10;--start:-1.6s"/></clipPath>
+    <clipPath id="second"><rect class="reveal" width="322" height="40" style="--length:322px;--chars:23;--start:3.4s"/></clipPath>
+    <clipPath id="third"><rect class="reveal" width="308" height="40" style="--length:308px;--chars:22;--start:8.4s"/></clipPath>
+  </defs>
+  <g class="line" transform="translate(154)" style="--length:140px;--chars:10;--start:-1.6s">
+    <use href="#arrow"/>
+    <text y="28" clip-path="url(#first)" textLength="140" lengthAdjust="spacingAndGlyphs">slop coder</text>
+    <g class="cursor"><use href="#bar" x="0"/></g>
+  </g>
+  <g class="line" transform="translate(63)" style="--length:322px;--chars:23;--start:3.4s">
+    <use href="#arrow"/>
+    <text y="28" clip-path="url(#second)" textLength="322" lengthAdjust="spacingAndGlyphs">just one more commit...</text>
+    <g class="cursor"><use href="#bar"/></g>
+  </g>
+  <g class="line" transform="translate(70)" style="--length:308px;--chars:22;--start:8.4s">
+    <use href="#arrow"/>
+    <text y="28" clip-path="url(#third)" textLength="308" lengthAdjust="spacingAndGlyphs">git commit -m "ribbit"</text>
+    <g class="cursor"><use href="#bar"/></g>
+  </g>
+</svg>

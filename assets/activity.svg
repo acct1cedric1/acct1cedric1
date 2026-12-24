@@ -1,0 +1,356 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity for the year ending Dec 24, 2026</title>
+  <desc id="desc">964 contributions on 110 active days. Longest streak of 18 days. Each tower is one week, oldest to newest. One lit floor per active day.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #eee7ff; text-anchor: middle; font-size: 22px; font-weight: 500; }
+    .num { fill: #fff2d6; font: bold 55px "SFMono-Regular", Consolas, "Liberation Mono", monospace; letter-spacing: -2px; }
+    .meta { fill: #d4c5ed; font: bold 17px "SFMono-Regular", Consolas, "Liberation Mono", monospace; letter-spacing: 1px; }
+    .left { text-anchor: start; } .right { text-anchor: end; }
+    .compact { display: none; }
+    @media (max-width: 590px) {
+      .wide { display: none; } .compact { display: inline; }
+      .meta { font-size: 30px; letter-spacing: 0; }
+      .label { font-size: 33px; }
+      .num { font-size: 65px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .light { animation: twinkle 3s steps(4) infinite alternate; }
+      .slow { animation: twinkle 4.2s steps(4) -2s infinite alternate-reverse; }
+      .frog { animation: hop 8s steps(6) infinite; }
+      .meteor { animation: shoot 10s linear infinite; }
+      @keyframes twinkle { to { opacity: .32 } }
+      @keyframes hop { 0%, 76%, 86%, 100% { transform: translateY(0) } 81% { transform: translateY(-16px) } }
+      @keyframes shoot {
+        0%, 56% { opacity: 0; transform: translate(108px,-42px) }
+        59% { opacity: 1 }
+        64%, 100% { opacity: 0; transform: translate(-72px,28px) }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#14132e"/><stop offset=".35" stop-color="#221b49"/>
+      <stop offset=".55" stop-color="#503078"/><stop offset=".72" stop-color="#bd467f"/>
+      <stop offset=".87" stop-color="#ff9664"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#ffdb89"/><stop offset="1" stop-color="#ff8d67"/>
+    </linearGradient>
+    <path id="floor" d="M4 0h7v8H4zM15 0h7v8h-7zM26 0h7v8h-7z"/>
+    <path id="spark" d="M-2-7h4v5h5v4H2v5h-4V2h-5v-4h5z" fill="#ffdaaf"/>
+    <path id="block" d="M0 0v-34h10v-13h2v13h10v14h6v-35h18v-8h4v8h6v29h8v-9h18v-43h12v-18h2v18h6v38h10v-9h18v14h6v-27h14v-6h4v6h6V0z"/>
+    <clipPath id="edge"><rect width="960" height="386" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="386" fill="url(#sky)"/>
+    <text class="meta left" x="32" y="39">GITHUB ACTIVITY</text>
+    <text class="meta right wide" x="928" y="39">PAST YEAR  ·  Dec 24, 2026</text>
+    <text class="meta right compact" x="928" y="39">YEAR TO Dec 24, 2026</text>
+    <path stroke="#53446f" stroke-width="2" d="M320 68v80M640 68v80"/>
+    <!-- Heart, star and flame -->
+    <g transform="translate(53 74) scale(3)">
+      <path fill="#ff697f" d="M2 0h4v2h2V0h4v2h2v5h-2v2h-2v2H8v2H6v-2H4V9H2V7H0V2h2z"/>
+      <path fill="#ffb3a0" d="M2 2h3v1H3v2H2z"/>
+      <path fill="#b63770" d="M12 4h2v3h-2v2h-2v2H8v2H6v-2h1v-1h2V8h2V6h1z"/>
+    </g>
+    <g transform="translate(382 70) scale(3)">
+      <path fill="#ffd172" d="M7 0h2v2h1v2h1v1h5v2h-1v1h-2v2h-1v2h1v3h-2v-1H9v-1H7v1H5v1H3v-3h1v-2H3V8H1V7H0V5h5V4h1V2h1z"/>
+      <path fill="#fff5ba" d="M7 3h1v3H6v1H2V6h3V5h2z"/>
+      <path fill="#f38a55" d="M13 7h2v1h-2v2h-1v2h1v3h-2v-3h-1v-2h1V9h1V8h1z"/>
+    </g>
+    <g transform="translate(711 68) scale(3)">
+      <path fill="#ff8a55" d="M6 0h2v2h2v2h1v3h2V5h1v3h1v5h-2v2h-2v1H4v-1H2v-2H1V8h2V5h1V3h1v4h1V5h1V2H6z"/>
+      <path fill="#ffe384" d="M8 7h1v2h2v3h1v2h-2v2H6v-1H4v-4h1V9h1v2h2z"/>
+    </g>
+    <text class="num" x="191" y="112" >964</text>
+    <text class="num" x="511" y="112">110</text>
+    <text class="num" x="831" y="112">18d</text>
+    <text class="label" x="160" y="150">Contributions</text>
+    <text class="label" x="480" y="150">Active days</text>
+    <text class="label" x="800" y="150">Best streak</text>
+    <g shape-rendering="crispEdges">
+      <!-- Evening sky -->
+      <path fill="#ffce91" transform="translate(68 182) scale(4)" d="M4 0h3v1H5v2H4v4h1v2h2v1h4V9h2V8h1v3h-2v2h-2v1H4v-1H2v-2H1V9H0V4h1V2h1V1h2z"/>
+      <path fill="#fff7c4" d="M72 198h4v-8h4v-4h8v-4h8v4h-8v4h-4v8h-4v16h-4v-4h-4z"/>
+      <g class="light">
+        <use href="#spark" x="184" y="203"/><use href="#spark" x="442" y="184"/>
+        <use href="#spark" x="670" y="203"/><use href="#spark" x="922" y="186"/>
+        <path fill="#ffe7a9" d="M34 170h4v4h-4zM119 203h4v4h-4zM340 188h4v4h-4zM508 209h4v4h-4zM780 182h4v4h-4zM852 222h4v4h-4z"/>
+      </g>
+      <g class="slow">
+        <use href="#spark" x="270" y="180"/><use href="#spark" x="387" y="211"/>
+        <use href="#spark" x="577" y="196"/><use href="#spark" x="849" y="179"/>
+        <path fill="#ffd7e6" d="M18 237h4v4h-4zM153 172h4v4h-4zM226 224h4v4h-4zM352 208h4v4h-4zM540 175h4v4h-4zM716 182h4v4h-4zM940 211h4v4h-4z"/>
+      </g>
+      <g transform="translate(326 211)">
+        <g class="meteor" opacity="0">
+          <path fill="#ff95a0" d="M0 0v-4h10v-4h10v-4h10v-4h10v-4h10v-3h10v-2h10v-1h12v2H70v2H60v3H50v3H40v4H30v4H20v4H10v4z"/>
+          <use href="#spark"/>
+        </g>
+      </g>
+      <path fill="#da598e" opacity=".5" d="M0 253h22v-8h36v9h36v-6h32v-6h22v-7h32v6h20v4h28v7h38v4h30v4H0zM310 233h20v-4h36v-8h38v6h20v6h42v5H310zM696 246h74v-8h48v-8h26v-6h41v6h14v8h28v-13h33v29H696z"/>
+      <path fill="#ff926a" opacity=".7" d="M0 258h110v-3h62v5h-36v3H0zM236 270h98v4h-98zM520 258h30v-5h45v-3h35v5h42v6H520zM822 247h85v-3h22v-5h31v12H822z"/>
+      <g fill="#683261">
+        <use href="#block" x="-20" y="336"/><use href="#block" x="140" y="330"/>
+        <use href="#block" x="300" y="351"/><use href="#block" x="460" y="344"/>
+        <use href="#block" x="620" y="342"/><use href="#block" x="780" y="338"/><use href="#block" x="940" y="335"/>
+      </g>
+      <path fill="#392354" d="M0 284h34v24h28v-10h30v9h40v-27h30v19h76v-6h37v17h70v-23h42v17h84v-8h84v16h128v-21h80v10h60v-10h70v12h31v-24h40v60H0z"/>
+      <g transform="translate(24 326)">
+    <title>Week 1 · 0 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="4" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v4h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    </g>
+    <g transform="translate(70 298)">
+    <title>Week 2 · 2 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="32" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v32h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(116 242)">
+    <title>Week 3 · 6 active days</title>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(162 242)">
+    <title>Week 4 · 6 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(208 256)">
+    <title>Week 5 · 5 active days</title>
+    <rect width="38" height="74" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v74h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(254 242)">
+    <title>Week 6 · 6 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(300 284)">
+    <title>Week 7 · 3 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="46" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v46h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(346 242)">
+    <title>Week 8 · 6 active days</title>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(392 228)">
+    <title>Week 9 · 7 active days</title>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(438 228)">
+    <title>Week 10 · 7 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(484 242)">
+    <title>Week 11 · 6 active days</title>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(530 284)">
+    <title>Week 12 · 3 active days</title>
+    <rect width="38" height="46" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v46h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(576 228)">
+    <title>Week 13 · 7 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(622 242)">
+    <title>Week 14 · 6 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(668 256)">
+    <title>Week 15 · 5 active days</title>
+    <rect width="38" height="74" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v74h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(714 242)">
+    <title>Week 16 · 6 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(760 228)">
+    <title>Week 17 · 7 active days</title>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(806 242)">
+    <title>Week 18 · 6 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(852 270)">
+    <title>Week 19 · 4 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <rect width="38" height="60" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v60h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(898 256)">
+    <title>Week 20 · 5 active days</title>
+    <rect width="38" height="74" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v74h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    </g>
+      <!-- A tiny rooftop visitor -->
+      <g transform="translate(760 192) scale(2)">
+        <g class="frog">
+          <path fill="#201633" d="M3 2h2V0h5v2h2V0h5v2h2v3h1v3h2v6h-2v4H2v-4H0V8h2V5h1z"/>
+          <path fill="#afd553" d="M4 3h2V1h3v2h4V1h3v2h2v4h1v5h-2v2h2v3H3v-3h2v-2H3V7h1z"/>
+          <path fill="#e3f56c" d="M4 3h2V1h3v1H6v2H5v3H4zM9 3h5v1H9z"/>
+          <path fill="#fff3ab" d="M6 4h3v4H6zM13 4h3v4h-3zM8 12h6v1h2v4H6v-4h2z"/>
+          <path fill="#231531" d="M6 5h2v3H6zM13 5h2v3h-2zM9 9h4v1H9zM8 8h1v1H8zM13 8h1v1h-1z"/>
+          <path fill="#ff9662" d="M4 9h3v1H4zM15 9h3v1h-3zM1 8h2v5H1zM19 8h2v5h-2z"/>
+        </g>
+      </g>
+    </g>
+    <path fill="#13112a" d="M0 330h960v56H0z"/>
+    <path fill="#f3a274" d="M0 330h960v2H0z"/>
+    <text x="32" y="367" class="meta left">LAST 20 WEEKS</text>
+    <text x="928" y="367" class="meta right wide">1 TOWER = 1 WEEK  ·  1 LIT FLOOR = 1 ACTIVE DAY</text>
+    <text x="928" y="367" class="meta right compact">1 LIT FLOOR = 1 ACTIVE DAY</text>
+  </g>
+</svg>

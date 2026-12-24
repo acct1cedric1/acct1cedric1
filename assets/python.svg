@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="36" viewBox="0 0 90 36" role="img" aria-label="Python">
+  <rect x="1" y="1" width="88" height="34" rx="7" fill="#211c39" stroke="#473964"/>
+  <path fill="#80beff" d="M16 8h9v2h2v6h-2v1h-9v2h-2v3h-3v-8h2v-1h7v-1h-5V9h1zm1 2v1h2v-1z" fill-rule="evenodd"/>
+  <path fill="#ffda6e" d="M25 28h-9v-2h-1v-5h2v-2h9v-1h2v-4h3v9h-2v1h-7v1h5v2h-2zm0-2v-1h-2v1z" fill-rule="evenodd"/>
+  <text x="35" y="23" fill="#f5edff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Python</text>
+</svg>
