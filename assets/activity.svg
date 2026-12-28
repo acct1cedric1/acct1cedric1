@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub activity for the year ending Dec 24, 2026</title>
-  <desc id="desc">967 contributions on 111 active days. Longest streak of 18 days. Each tower is one week, oldest to newest. One lit floor per active day.</desc>
+  <title id="title">GitHub activity for the year ending Dec 28, 2026</title>
+  <desc id="desc">1,074 contributions on 115 active days. Longest streak of 18 days. Each tower is one week, oldest to newest. One lit floor per active day.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #eee7ff; text-anchor: middle; font-size: 22px; font-weight: 500; }
     .num { fill: #fff2d6; font: bold 55px "SFMono-Regular", Consolas, "Liberation Mono", monospace; letter-spacing: -2px; }
@@ -44,8 +44,8 @@
   <g clip-path="url(#edge)">
     <rect width="960" height="386" fill="url(#sky)"/>
     <text class="meta left" x="32" y="39">GITHUB ACTIVITY</text>
-    <text class="meta right wide" x="928" y="39">PAST YEAR  ·  Dec 24, 2026</text>
-    <text class="meta right compact" x="928" y="39">YEAR TO Dec 24, 2026</text>
+    <text class="meta right wide" x="928" y="39">PAST YEAR  ·  Dec 28, 2026</text>
+    <text class="meta right compact" x="928" y="39">YEAR TO Dec 28, 2026</text>
     <path stroke="#53446f" stroke-width="2" d="M320 68v80M640 68v80"/>
     <!-- Heart, star and flame -->
     <g transform="translate(53 74) scale(3)">
@@ -62,8 +62,8 @@
       <path fill="#ff8a55" d="M6 0h2v2h2v2h1v3h2V5h1v3h1v5h-2v2h-2v1H4v-1H2v-2H1V8h2V5h1V3h1v4h1V5h1V2H6z"/>
       <path fill="#ffe384" d="M8 7h1v2h2v3h1v2h-2v2H6v-1H4v-4h1V9h1v2h2z"/>
     </g>
-    <text class="num" x="191" y="112" >967</text>
-    <text class="num" x="511" y="112">111</text>
+    <text class="num" x="191" y="112" textLength="158" lengthAdjust="spacingAndGlyphs">1,074</text>
+    <text class="num" x="511" y="112">115</text>
     <text class="num" x="831" y="112">18d</text>
     <text class="label" x="160" y="150">Contributions</text>
     <text class="label" x="480" y="150">Active days</text>
@@ -96,22 +96,28 @@
         <use href="#block" x="620" y="342"/><use href="#block" x="780" y="338"/><use href="#block" x="940" y="335"/>
       </g>
       <path fill="#392354" d="M0 284h34v24h28v-10h30v9h40v-27h30v19h76v-6h37v17h70v-23h42v17h84v-8h84v16h128v-21h80v10h60v-10h70v12h31v-24h40v60H0z"/>
-      <g transform="translate(24 326)">
-    <title>Week 1 · 0 active days</title>
+      <g transform="translate(24 298)">
+    <title>Week 1 · 2 active days</title>
     <path fill="#25193c" d="M19 0v-6h15v6"/>
-    <rect width="38" height="4" fill="#171331"/>
-    <path fill="#37204f" d="M32 0h6v4h-6z"/>
-    <path fill="#a462a0" d="M0 0h38v2H0z"/>
-    </g>
-    <g transform="translate(70 298)">
-    <title>Week 2 · 2 active days</title>
-    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
-    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
     <rect width="38" height="32" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v32h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
     <use href="#floor" y="5" fill="url(#glass)"/>
     <use href="#floor" y="19" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(70 242)">
+    <title>Week 2 · 6 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <rect width="38" height="88" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v88h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
     <g transform="translate(116 242)">
     <title>Week 3 · 6 active days</title>
@@ -125,21 +131,9 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(162 242)">
-    <title>Week 4 · 6 active days</title>
+    <g transform="translate(162 256)">
+    <title>Week 4 · 5 active days</title>
     <path fill="#25193c" d="M19 0v-6h15v6"/>
-    <rect width="38" height="88" fill="#171331"/>
-    <path fill="#37204f" d="M32 0h6v88h-6z"/>
-    <path fill="#a462a0" d="M0 0h38v2H0z"/>
-    <use href="#floor" y="5" fill="url(#glass)"/>
-    <use href="#floor" y="19" fill="url(#glass)"/>
-    <use href="#floor" y="33" fill="url(#glass)"/>
-    <use href="#floor" y="47" fill="url(#glass)"/>
-    <use href="#floor" y="61" fill="url(#glass)"/>
-    <use href="#floor" y="75" fill="url(#glass)"/>
-    </g>
-    <g transform="translate(208 256)">
-    <title>Week 5 · 5 active days</title>
     <rect width="38" height="74" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v74h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -149,10 +143,8 @@
     <use href="#floor" y="47" fill="url(#glass)"/>
     <use href="#floor" y="61" fill="url(#glass)"/>
     </g>
-    <g transform="translate(254 242)">
-    <title>Week 6 · 6 active days</title>
-    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
-    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <g transform="translate(208 242)">
+    <title>Week 5 · 6 active days</title>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -163,9 +155,10 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(300 284)">
-    <title>Week 7 · 3 active days</title>
-    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <g transform="translate(254 284)">
+    <title>Week 6 · 3 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
     <rect width="38" height="46" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v46h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -173,8 +166,9 @@
     <use href="#floor" y="19" fill="url(#glass)"/>
     <use href="#floor" y="33" fill="url(#glass)"/>
     </g>
-    <g transform="translate(346 242)">
-    <title>Week 8 · 6 active days</title>
+    <g transform="translate(300 242)">
+    <title>Week 7 · 6 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -184,6 +178,19 @@
     <use href="#floor" y="47" fill="url(#glass)"/>
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
+    </g>
+    <g transform="translate(346 228)">
+    <title>Week 8 · 7 active days</title>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
     </g>
     <g transform="translate(392 228)">
     <title>Week 9 · 7 active days</title>
@@ -198,23 +205,10 @@
     <use href="#floor" y="75" fill="url(#glass)"/>
     <use href="#floor" y="89" fill="url(#glass)"/>
     </g>
-    <g transform="translate(438 228)">
-    <title>Week 10 · 7 active days</title>
+    <g transform="translate(438 242)">
+    <title>Week 10 · 6 active days</title>
     <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
     <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
-    <rect width="38" height="102" fill="#171331"/>
-    <path fill="#37204f" d="M32 0h6v102h-6z"/>
-    <path fill="#a462a0" d="M0 0h38v2H0z"/>
-    <use href="#floor" y="5" fill="url(#glass)"/>
-    <use href="#floor" y="19" fill="url(#glass)"/>
-    <use href="#floor" y="33" fill="url(#glass)"/>
-    <use href="#floor" y="47" fill="url(#glass)"/>
-    <use href="#floor" y="61" fill="url(#glass)"/>
-    <use href="#floor" y="75" fill="url(#glass)"/>
-    <use href="#floor" y="89" fill="url(#glass)"/>
-    </g>
-    <g transform="translate(484 242)">
-    <title>Week 11 · 6 active days</title>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -225,8 +219,8 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(530 284)">
-    <title>Week 12 · 3 active days</title>
+    <g transform="translate(484 284)">
+    <title>Week 11 · 3 active days</title>
     <rect width="38" height="46" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v46h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -234,9 +228,8 @@
     <use href="#floor" y="19" fill="url(#glass)"/>
     <use href="#floor" y="33" fill="url(#glass)"/>
     </g>
-    <g transform="translate(576 228)">
-    <title>Week 13 · 7 active days</title>
-    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <g transform="translate(530 228)">
+    <title>Week 12 · 7 active days</title>
     <rect width="38" height="102" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v102h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -248,10 +241,9 @@
     <use href="#floor" y="75" fill="url(#glass)"/>
     <use href="#floor" y="89" fill="url(#glass)"/>
     </g>
-    <g transform="translate(622 242)">
-    <title>Week 14 · 6 active days</title>
-    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
-    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <g transform="translate(576 242)">
+    <title>Week 13 · 6 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -262,8 +254,10 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(668 256)">
-    <title>Week 15 · 5 active days</title>
+    <g transform="translate(622 256)">
+    <title>Week 14 · 5 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
     <rect width="38" height="74" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v74h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -273,9 +267,8 @@
     <use href="#floor" y="47" fill="url(#glass)"/>
     <use href="#floor" y="61" fill="url(#glass)"/>
     </g>
-    <g transform="translate(714 242)">
-    <title>Week 16 · 6 active days</title>
-    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <g transform="translate(668 242)">
+    <title>Week 15 · 6 active days</title>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -286,8 +279,9 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(760 228)">
-    <title>Week 17 · 7 active days</title>
+    <g transform="translate(714 228)">
+    <title>Week 16 · 7 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
     <rect width="38" height="102" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v102h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -299,10 +293,8 @@
     <use href="#floor" y="75" fill="url(#glass)"/>
     <use href="#floor" y="89" fill="url(#glass)"/>
     </g>
-    <g transform="translate(806 242)">
-    <title>Week 18 · 6 active days</title>
-    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
-    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
+    <g transform="translate(760 242)">
+    <title>Week 17 · 6 active days</title>
     <rect width="38" height="88" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v88h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -313,9 +305,10 @@
     <use href="#floor" y="61" fill="url(#glass)"/>
     <use href="#floor" y="75" fill="url(#glass)"/>
     </g>
-    <g transform="translate(852 270)">
-    <title>Week 19 · 4 active days</title>
-    <path fill="#25193c" d="M19 0v-6h15v6"/>
+    <g transform="translate(806 270)">
+    <title>Week 18 · 4 active days</title>
+    <path fill="#201839" d="M6 0v-8h16v8M10-8v-14h2v14"/>
+    <rect class="light" x="9" y="-23" width="4" height="4" fill="#ff879b"/>
     <rect width="38" height="60" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v60h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -324,8 +317,9 @@
     <use href="#floor" y="33" fill="url(#glass)"/>
     <use href="#floor" y="47" fill="url(#glass)"/>
     </g>
-    <g transform="translate(898 256)">
-    <title>Week 20 · 5 active days</title>
+    <g transform="translate(852 256)">
+    <title>Week 19 · 5 active days</title>
+    <path fill="#25193c" d="M19 0v-6h15v6"/>
     <rect width="38" height="74" fill="#171331"/>
     <path fill="#37204f" d="M32 0h6v74h-6z"/>
     <path fill="#a462a0" d="M0 0h38v2H0z"/>
@@ -335,8 +329,21 @@
     <use href="#floor" y="47" fill="url(#glass)"/>
     <use href="#floor" y="61" fill="url(#glass)"/>
     </g>
+    <g transform="translate(898 228)">
+    <title>Week 20 · 7 active days</title>
+    <rect width="38" height="102" fill="#171331"/>
+    <path fill="#37204f" d="M32 0h6v102h-6z"/>
+    <path fill="#a462a0" d="M0 0h38v2H0z"/>
+    <use href="#floor" y="5" fill="url(#glass)"/>
+    <use href="#floor" y="19" fill="url(#glass)"/>
+    <use href="#floor" y="33" fill="url(#glass)"/>
+    <use href="#floor" y="47" fill="url(#glass)"/>
+    <use href="#floor" y="61" fill="url(#glass)"/>
+    <use href="#floor" y="75" fill="url(#glass)"/>
+    <use href="#floor" y="89" fill="url(#glass)"/>
+    </g>
       <!-- A tiny rooftop visitor -->
-      <g transform="translate(760 192) scale(2)">
+      <g transform="translate(760 206) scale(2)">
         <g class="frog">
           <path fill="#201633" d="M3 2h2V0h5v2h2V0h5v2h2v3h1v3h2v6h-2v4H2v-4H0V8h2V5h1z"/>
           <path fill="#afd553" d="M4 3h2V1h3v2h4V1h3v2h2v4h1v5h-2v2h2v3H3v-3h2v-2H3V7h1z"/>
